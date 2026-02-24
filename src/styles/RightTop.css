@@ -1,0 +1,62 @@
+.right-top-card {
+    height: 100%;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-top-title {
+    margin: 0 !important;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.see-all {
+    cursor: pointer;
+    color: #22b892;
+    font-weight: bold;
+}
+
+.right-top-divider {
+    margin: 12px 0;
+}
+
+.right-top-content {
+    flex: 1;
+    padding-right: 4px;
+}
+
+.right-top-content .ant-table {
+    background: transparent;
+}
+
+.right-top-content .ant-table-tbody > tr > td {
+    padding: 8px 0;
+}
+
+.shop-button {
+    margin-top: 20px;
+    padding: 20px 0;
+    width: 100%;
+    background: #028a7b;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.item-cell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.item-icon {
+    font-size: 24px;
+    color: black;
+}

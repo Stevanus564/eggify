@@ -1,0 +1,21 @@
+.container{
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to right, #019973, #04c999);
+    border-radius: min(0.889vh, 0.5vw);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: visible;
+}
+
+.right-container{
+    position: absolute;
+    top: -11%;
+    right: 9%;
+}
+
+.right-container img{
+    width: min(33.778vh, 19vw);
+    height: min(33.778vh, 19vw);
+}

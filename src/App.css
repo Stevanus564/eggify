@@ -1,38 +1,152 @@
-.App {
-  text-align: center;
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.layout {
+  display: flex;
   min-height: 100vh;
+}
+
+.sider{
+  height: auto;
+  min-width: min(11.111vh, 6.25vw) !important;
+  max-width: min(11.111vh, 6.25vw) !important;
+  background: #dceeec;
+  padding: min(0.924vh, 0.52vw) 0vw min(0.924vh, 0.52vw) 0vw;
+}
+
+.side-container{
+  height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.logo{
+  display: flex;
+  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.logo img{
+  width: min(7.413vh, 4.17vw);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.menu{
+  border: none;
+  background: transparent;
+}
+
+.menu-container{
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: auto !important;
+  padding: min(1.388vh, 0.781vw) 0px min(1.388vh, 0.781vw) 0px !important;
+}
+
+.ant-menu{
+  width: 100%;
+  position: relative;
+  top: 5%;
+}
+
+.ant-menu-title-content{
+  margin: 0 !important;
+  height: min(1.849vh, 1.04vw);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: min(0.462vh, 0.26vw);
+}
+
+.menu-icon{
+  font-size: min(1.849vh, 1.04vw) !important;
+}
+
+.menu-spacer{
+  height: min(21.333vh, 12vw);
+}
+
+.header{
+  background: #ffffff;
+  height: min(9.262vh, 5.21vw);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: min(0.092vh, 0.052vw) solid gray;
+}
+
+.search-bar{
+  width: min(69.44vh, 39.06vw);
+  height: min(4.622vh, 2.6vw);
+  font-size: min(1.671vh, 0.94vw);
+  background: #d9efec;
+}
+
+.component{
+  display: flex;
+  align-items: center;
+  gap: min(3.698vh, 2.08vw);
+}
+
+.switch-theme{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: min(0.924vh, 0.52vw);
+}
+
+.icon-theme-sun{
+  color: orange;
+  font-size: min(1.849vh, 1.04vw);
+}
+
+.icon-theme-moon{
+  color: navy;
+  font-size: min(1.849vh, 1.04vw);
+}
+
+.switch-btn{
+  background: #0f7e6c;
+}
+
+.badge{
+  display: flex;
+  align-items: center;
+}
+
+.bell{
+  font-size: min(3.236vh, 1.82vw);
+}
+
+.avatar{
+  width: min(4.444vh, 2.5vw);
+  height: min(4.444vh, 2.5vw);
+}
+
+.hero-card{
+  display: flex;
+  background: linear-gradient(135deg, #009470, #6fd6b8) !important;
+}
+
+.right-container-1{
+  position: absolute;
+  right: 7%;
+  top: -9%;
+}
+.right-container-1 img{
+  width: 300px;
+  height: 300px;
+}
+
+.ant-menu-item-selected{
+  background: white !important;
+  color: #009470 !important;
+  position: absolute;
+  left: 10%;
 }

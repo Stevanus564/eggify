@@ -1,0 +1,44 @@
+.top-container-bot{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title-top-bottom-text{
+    font-size: 20px;
+}
+.title-top-bottom{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.title-top-bottom-btn{
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    background: #e9e9eb;
+}
+
+.left-container-note{
+    display: flex;
+    gap: 10px;
+}
+
+.left-container-note-btn{
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    background: #e9e9eb;
+}
+
+.top-container-note{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-container-note{
+    display: flex;
+    gap: 10px
+}

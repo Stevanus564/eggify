@@ -1,0 +1,128 @@
+.top-container{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1vw;
+    padding: min(0.6vh, 0.4vw) 0;
+    height: fit-content;
+}
+
+.date{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: min(7vh, 4vw);
+    width: min(6vh, 3.5vw);
+    background: #fef0e2;
+    border: 2px solid #019973;
+    border-radius: 22px;
+
+    font-size: min(1vw, 1.5vh);
+    transition: all 0.2s ease;
+}
+
+.text-date{
+    font-size: 0.7em;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    color: #019973;
+    opacity: 0.85;
+}
+
+.num{
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #019973;
+    line-height: 1;
+}
+
+.btn-bot{
+    border-radius: 50px;
+    background: #fef0e2;
+    font-weight: bold;
+    color: #0f7e6c;
+    border: 1px solid #0f7e6c;
+}
+
+.bottom-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1vw;
+}
+
+.icon{
+    display: flex;
+    gap: 1vw;
+}
+
+.icon div{
+    display: flex;
+    align-items: center;
+    gap: 0.2vw;
+    font-size: 1vw;
+}
+
+.btn-bot{
+    border-radius: 50px;
+    background: #fef0e2;
+    font-weight: bold;
+    color: #0f7e6c;
+    border: 1px solid #0f7e6c;
+    padding: 0.4vw 1.2vw;
+    transition: all 0.2s ease;
+}
+
+.btn-bot:hover{
+    background: #0f7e6c;
+    color: #fff;
+    border-color: #0f7e6c;
+}
+
+.card-mid{
+    height: 100%;
+    background: #fee4e5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 0.5vw;
+}
+
+.title-card{
+    font-size: 20px;
+}
+.img-menu{
+    width: 130px;
+    height: 130px;
+    background: gray;
+    border-radius: 50%;
+}
+.bot-container-2{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icon-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    text-align: left;
+}
+.icon-2 div{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 5px;
+}
+.btn-2{
+    background: #fee4e5;
+    border: 1px solid;
+    color: #0f7e6c;
+    border-radius: 50px;
+    font-weight: bold;
+}
